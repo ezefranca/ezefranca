@@ -2,7 +2,7 @@
 
 [👨🏻‍💻](https://ezefranca.com/timeline)
 - 🙋🏻‍♂️ I'm **Ezequiel Santos**, developer and creative technologist
-- 👋 **Hello!** Wishing you a wonderful *Monday* on this 30 of November of 2026. 🎼 **Computer Security Day!**
+- 👋 **Hello!** Wishing you a wonderful *Tuesday* on this 01 of December of 2026.
 
 
 
