@@ -2,7 +2,7 @@
 
 [👨🏻‍💻](https://ezefranca.com/timeline)
 - 🙋🏻‍♂️ I'm **Ezequiel Santos**, developer and creative technologist
-- 👋 **Hello!** Wishing you a wonderful *Friday* on this 04 of December of 2026. 👨‍💻 **Computer Science Education Week!**
+- 👋 **Hello!** Wishing you a wonderful *Saturday* on this 05 of December of 2026.
 
 
 
@@ -15,9 +15,9 @@
 
 > [!NOTE]
 > Last personal updates:
+>  - [🎮 Presenting at Videojogos 2026](https://ezefranca.com/news/event-videojogos-lisbon-2026)
 >  - [🎮 Speaking at IEEE CoG 2026](https://ezefranca.com/news/academic-ieee-cog-2026)
 >  - [🇧🇷 Paper published at IEEE SeGAH 2026](https://ezefranca.com/news/paper-at-segah-2026)
->  - [🎤 Presenting at the RUN-EU Doctoral Symposium](https://ezefranca.com/news/presenting-run-eu-doctoral-symposium-2026)
 
 > <hr>
 
