@@ -2,7 +2,7 @@
 
 [👨🏻‍💻](https://ezefranca.com/timeline)
 - 🙋🏻‍♂️ I'm **Ezequiel Santos**, developer and creative technologist
-- 👋 **Hello!** Wishing you a wonderful *Thursday* on this 10 of December of 2026. 🕊️ **Human Rights Day!**
+- 👋 **Hello!** Wishing you a wonderful *Friday* on this 11 of December of 2026.
 
 
 
