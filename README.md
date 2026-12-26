@@ -2,7 +2,7 @@
 
 [👨🏻‍💻](https://ezefranca.com/timeline)
 - 🙋🏻‍♂️ I'm **Ezequiel Santos**, developer and creative technologist
-- 👋 **Hello!** Wishing you a wonderful *Friday* on this 25 of December of 2026. 🎄 **Christmas Day!**
+- 👋 **Hello!** Wishing you a wonderful *Saturday* on this 26 of December of 2026.
 
 
 
